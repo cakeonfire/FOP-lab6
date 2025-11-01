@@ -1,5 +1,5 @@
 TYPE := .cpp
-SRC  := task_2
+SRC  := task_3
 OUT_DIR := out
 
 ifeq ($(TYPE), .c)
